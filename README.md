@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/Kishore312006/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Kishore312006/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/Kishore312006/leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Kishore312006/leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Kishore312006/leetcode/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Kishore312006/leetcode/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Kishore312006/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Kishore312006/leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Kishore312006/leetcode/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Kishore312006/leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Kishore312006/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Kishore312006/leetcode/tree/master/0013-roman-to-integer) |
+| [0189-rotate-array](https://github.com/Kishore312006/leetcode/tree/master/0189-rotate-array) |
 ## Design
 |  |
 | ------- |
